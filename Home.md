@@ -81,3 +81,8 @@ https://www.kaggle.com/rtatman/speech-accent-archive
 ![](https://github.com/tejaswini99-star/Python-Project/blob/master/output2.PNG)
 
 
+Contributions:
+Srujan - 75% of code
+Alekya - Project Proposal
+Tejaswini - Wiki 
+Sai SivaReddy - 25% of code and helped in wiki
