@@ -64,7 +64,44 @@ This data set contains the following files:
 •	speakers_all.csv: demographic information on every speaker
 •	recording: a zipped folder containing .mp3 files with speech
 
-Part 2 Increment: Audio feature extraction and comparing all the accents.
+# Part 2 Increment: Audio feature extraction and comparing all the accents.
+1.In this project we are using CNN approach to solve problem set. (CNN) have been used for spectrographic analysis of sound data for music classification (Costa,Oliveira, and Silla 2017) and for recognizing aspects of human speech.
+2.The other available approach is KNN,GMN however those approached doesn't give satisfactory results. K-Nearest Neighbour (KNN) is a supervised learning technique where a new instance is classified based on the closest training samples present in the feature space. The proposed KNN model classifies the given input signal is either speech or music. Keywords: Speech, Music, Feature Extraction, KNN.
+3. A convolutional neural network (CNN) based architecture which captures a hierarchy of features to beat the previous benchmarks of accent classification, through a novel and elegant technique of applying variable filter sizes along the frequency band of the audio utterances.
+However, it is found that these simple features-based methods cannot offer satisfactory results particularly when a smaller window is used or when more audio classes such as environment sounds are taken into consideration.
+4.![](https://github.com/tejaswini99-star/Python-Project/blob/master/c1.JPG)
+ ![](https://github.com/tejaswini99-star/Python-Project/blob/master/o1.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/c2.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/c21.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/c22.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/o2.JPG)
+3 different sampling rates are plotted, at 44kHz, 6kHz and 1000kHz and see how they differ, using the female version of the audio.We have used female french voice .
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f1.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f12.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f13.JPG)
+We analyzed male voice at 44kHz, 6kHz and 1000kHz.
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f2.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f21.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f22.JPG)
+We have observed that a male speaker seems to have a more consistent pitch overtime versus the female counter part, whom we can clearly see an obvious huge spike in amplitude.
+### MFCC
+On the feature we have worked on the MFCC which is a represetation of the vocal tract that produces the sound.
+ MFCC for female version
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f3.JPG)
+ MFCC for male version
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f31.JPG)
+MFCC for male version
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f32.JPG)
+
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f32%20o.JPG)
+
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f33.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/f33%20oJPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/1.JPG)
+![](https://github.com/tejaswini99-star/Python-Project/blob/master/2.JPG)
+6.We used Google colab to run code and we have uploaded recordings file to google drive and accessed through google colab.
+
+
 
 
 The dataset has been taken from –
@@ -82,7 +119,7 @@ https://www.kaggle.com/rtatman/speech-accent-archive
 
 
 Contributions:
-Srujan - 75% of code
-Alekya - Project Proposal
-Tejaswini - Wiki 
-Sai SivaReddy - 25% of code and helped in wiki
+Srujan - code(worked on cnn and MFCC)
+Alekhya - code(worked on cnn, Audio wave)
+Tejaswini - code(worked on knn, Log Mel-spectogram and wiki)
+Sai SivaReddy -code(worked on knn, Harmonic-percussive source separation and wiki)
